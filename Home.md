@@ -17,7 +17,7 @@ Registro cronológico de cada sessão jogada, com resumos dos eventos principais
 Mapas e descrições dos lugares visitados:
 - [[Phandalin]] — Vila mineradora e base de operações do grupo
 - [[Castelo de Cragmaw]] — Fortaleza goblinóide
-- [[Caverna da Onda de Eco]] — A lendária mina perdida
+- Caverna da Onda de Eco — A lendária mina perdida
 - [[Trilha Triboar]] — Rota comercial perigosa
 - [[Bosque de Neverwinter]] — Floresta antiga ao norte
 
