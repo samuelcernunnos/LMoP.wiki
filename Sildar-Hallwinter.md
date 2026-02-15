@@ -5,7 +5,7 @@
 **Ocupação**: Guerreiro aposentado / Agente da Lords' Alliance  
 **Localização**: [[Phandalin]] (Geralmente no Salão Comunal)  
 **Facção**: [[Lords' Alliance]]  
-**Status**: Vivo (se resgatado na Caverna Cragmaw)
+**Status**: Vivo
 
 ---
 
