@@ -1,100 +1,77 @@
-# Template: Locais
+# Locais
 
-# [Nome do Local]
+# Índice de Locais da Campanha
 
-**Tipo**: [Vila/Masmorra/Floresta/Castelo etc.]  
-**Região**: [Costa da Espada / Área específica]  
-**População**: [Estimativa] / Inabitado  
-**Governo**: [Tipo de liderança]  
-**Nível de perigo**: ★☆☆☆☆ (Seguro) até ★★★★★ (Mortal)
+**Tipo**: Região de Aventura  
+**Região**: Costa da Espada e arredores de Neverwinter  
+**População**: Diversa (Humanos, Anões, Orcs, Monstros)  
+**Governo**: Vários (Vilas independentes, tribos, ruínas)  
+**Nível de perigo**: Variável (de ★ a ★★★★★)
 
 ---
 
 ## Descrição Geral
-[2-4 frases pintando o cenário: atmosfera, características visuais marcantes, primeira impressão]
+Esta página lista todos os locais importantes descobertos ou mencionados durante a campanha "A Mina Perdida de Phandelver". Use os links abaixo para acessar os detalhes completos de cada lugar, incluindo mapas, NPCs e segredos.
 
 ---
 
 ## Áreas Importantes
 
-### [Nome da Área 1]
-**Localização**: [Onde fica dentro do local maior]  
-**Descrição**: [O que tem aqui]  
-**NPCs presentes**: [[Nome do NPC]]  
-**Itens/Segredos**: [O que pode ser encontrado]
+### [[Phandalin]]
+**Localização**: Vale de Triboar, a leste da Estrada Alta.  
+**Descrição**: Vila mineira rústica e base de operações do grupo.  
+**NPCs presentes**: [[Sildar Hallwinter]], [[Toblen Stonehill]], [[Elmar Barthen]].  
+**Itens/Segredos**: O esconderijo dos Redbrands na [[Mansão Tresendar]].
 
-### [Nome da Área 2]
-**Localização**: [Posição relativa]  
-**Descrição**: [Detalhes]  
-**Perigos**: [Armadilhas, monstros, desafios]
+### [[Ruínas de Thundertree]]
+**Localização**: Borda da Floresta de Neverwinter.  
+**Descrição**: Vila abandonada coberta de cinzas e infestada de zumbis e plantas malignas.  
+**Perigos**: Dragão Verde Jovem ([[Venomfang]]), Cultistas do Dragão.
 
-### [Nome da Área 3]
-[Continue conforme necessário]
+### [[Pico da Wyvern]] (Wyvern Tor)
+**Localização**: Contrafortes das Montanhas da Espada.  
+**Descrição**: Afloramento rochoso usado como posto avançado por orcs.  
+**Perigos**: Bando de Orcs de Brughor e um Ogro.
+
+### [[Castelo Cragmaw]]
+**Localização**: Floresta de Neverwinter (Localização exata desconhecida).  
+**Descrição**: Fortaleza goblinóide onde o Rei Grol governa.  
+**Perigos**: Goblins, Hobgoblins, Gricks e o próprio Rei Grol.
+
+### [[Caverna da Onda de Eco]]
+**Localização**: Montanhas da Espada (Localização exata desconhecida).  
+**Descrição**: A lendária mina perdida do Pacto de Phandelver.  
+**Perigos**: A Aranha Negra ([[Nezznar]]), mortos-vivos e a Forja das Magias.
 
 ---
 
-## NPCs Residentes
-- [[Nome do NPC]]: [ocupação e importância]
-- [[Nome do NPC]]: [papel no local]
-- [[Nome do NPC]]: [relação com quests]
+## Locais Menores e Rumores
+
+- **[[Poço da Velha Coruja]]**: Ruínas antigas a nordeste, rumor de mortos-vivos.
+- **[[Conyberry]]**: Vila fantasma na floresta, lar da banshee [[Agatha]].
+- **[[Caverna Cragmaw]]**: Esconderijo dos goblins na Trilha Triboar (já visitado).
 
 ---
 
 ## Quests Relacionadas
-- [[Nome da Quest]]: [como este local se conecta]
-- [[Nome da Quest]]: [objetivo aqui]
+- **Encontrar o Castelo Cragmaw**: [[Sildar Hallwinter]] busca [[Gundren Rockseeker]].
+- **Ameaça Orc**: [[Harbin Wester]] quer o fim dos orcs no [[Pico da Wyvern]].
+- **Barganha da Banshee**: [[Irmã Garaele]] precisa de informações de [[Agatha]].
 
 ---
 
-## História
-[Background do local: quem fundou, eventos importantes do passado, ruínas antigas, batalhas etc.]
-
----
-
-## Recursos e Serviços
-
-**Comércio:**
-- [Loja/Vendedor]: [o que vende]
-- [Ferreiro/Alquimista]: [especialidade]
-
-**Hospedagem:**
-- [Nome da estalagem]: [preço e qualidade]
-
-**Outros:**
-- [Templo/Guilda/Biblioteca]: [serviços disponíveis]
-
----
-
-## Mapa
-[Link para imagem do mapa, se disponível]  
-`![Mapa de [Nome do Local]](URL-da-imagem)`
-
----
-
-## Eventos da Campanha
-
-### [[Sessão X]]
-[O que aconteceu aqui nesta sessão]
-
-### [[Sessão Y]]
-[Mudanças ou desenvolvimentos]
-
----
-
-## Rumores e Hooks
-- [Rumor 1]: [fonte e veracidade]
-- [Rumor 2]: [possível gancho de quest]
-- [Rumor 3]: [informação falsa plantada]
+## Mapa da Região
+![Mapa da Costa da Espada - Phandelver](https://i.pinimg.com/originals/93/36/6e/93366e59441220478051770289196303.jpg)
 
 ---
 
 ## Notas do Mestre
-[Informações secretas, planos futuros, conexões ocultas que os jogadores ainda não descobriram]
+Os jogadores atualmente conhecem a localização de Phandalin, Thundertree e Wyvern Tor. O Castelo Cragmaw e a Mina Perdida (Wave Echo Cave) ainda precisam ser descobertos através de exploração ou interrogatório de NPCs (Reidoth, Goblins, etc).
 
 ---
 
-**Locais próximos**: [[Local 1]] | [[Local 2]]  
-**Facções presentes**: [[Facção 1]] | [[Facção 2]]  
-**Primeira visita**: [[Sessão X]]
+**Locais próximos**: [[Neverwinter]] (Oeste) | [[Triboar]] (Leste)  
+**Facções presentes**: [[Lords' Alliance]] | [[Harpers]] | [[Zhentarim]] | [[Ordem da Manopla]] | [[Enclave Esmeralda]]  
+**Primeira visita**: [[Sessão 1]]
 
 ---
