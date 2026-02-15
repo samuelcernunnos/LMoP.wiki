@@ -1,15 +1,5 @@
 # Locais
 
-# Índice de Locais da Campanha
-
-**Tipo**: Região de Aventura  
-**Região**: Costa da Espada e arredores de Neverwinter  
-**População**: Diversa (Humanos, Anões, Orcs, Monstros)  
-**Governo**: Vários (Vilas independentes, tribos, ruínas)  
-**Nível de perigo**: Variável (de ★ a ★★★★★)
-
----
-
 ## Descrição Geral
 Esta página lista todos os locais importantes descobertos ou mencionados durante a campanha "A Mina Perdida de Phandelver". Use os links abaixo para acessar os detalhes completos de cada lugar, incluindo mapas, NPCs e segredos.
 
