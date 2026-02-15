@@ -29,7 +29,7 @@
 ## Relações
 
 **Aliados:**
-- [[Nome]]: [tipo de relação]
+- [[Sildar Hallwinter]]: Amigo, foi resgatado pelos PJs
 
 **Inimigos:**
 - [[Nome]]: [motivo do conflito]
